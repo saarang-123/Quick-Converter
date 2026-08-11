@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="QuickConvert - Fast and simple unit conversion for length, weight, temperature and time."
+    >
+
+    <title>QuickConvert — Simple Unit Converter</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+       
+    </style>
+</head>
+
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header>
+
+        <div class="brand">
+
+            <div class="brand-icon">
+                ⇄
+            </div>
+
+            <div class="brand-name">
+                QuickConvert
+            </div>
+
+        </div>
+
+
+        <div class="hero">
+
+            <h1>
+                Convert anything,
+                <span class="gradient-text">
+                    instantly.
+                </span>
+            </h1>
+
+            <p>
+                A fast, simple and beautiful unit
+                converter for everyday calculations.
+                No signup. No complicated settings.
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         MAIN
+    ========================== -->
+
+    <main>
+
+        <!-- Categories -->
+
+        <div class="categories">
+
+            <button
+                class="category-btn active"
+                data-category="length">
+
+                📏 Length
+
+            </button>
+
+
+            <button
+                class="category-btn"
+                data-category="weight">
+
+                ⚖️ Weight
+
+            </button>
+
+
+            <button
+                class="category-btn"
+                data-category="temperature">
+
+                🌡️ Temperature
+
+            </button>
+
+
+            <button
+                class="category-btn"
+                data-category="time">
+
+                ⏱️ Time
+
+            </button>
+
+        </div>
+
+
+        <!-- Converter -->
+
+        <section class="converter-card">
+
+            <div class="converter-heading">
+
+                <div>
+
+                    <h2 id="converterTitle">
+                        Length Converter
+                    </h2>
+
+                    <p id="converterDescription">
+                        Convert between different
+                        units of length.
+                    </p>
+
+                </div>
+
+
+                <div
+                    class="unit-icon"
+                    id="unitIcon">
+
+                    📏
+
+                </div>
+
+            </div>
+
+
+            <div class="conversion-grid">
+
+                <!-- FROM -->
+
+                <div class="field">
+
+                    <label>
+                        From
+                    </label>
+
+                    <div class="input-box">
+
+                        <input
+                            type="number"
+                            id="fromValue"
+                            value="1"
+                            placeholder="Enter value"
+                        >
+
+                        <select id="fromUnit">
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SWAP -->
+
+                <button
+                    class="swap-btn"
+                    id="swapBtn"
+                    title="Swap units">
+
+                    ⇄
+
+                </button>
+
+
+                <!-- TO -->
+
+                <div class="field">
+
+                    <label>
+                        To
+                    </label>
+
+                    <div class="input-box">
+
+                        <input
+                            type="text"
+                            id="toValue"
+                            readonly
+                        >
+
+                        <select id="toUnit">
+                        </select>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ACTIONS -->
+
+            <div class="actions">
+
+                <button
+                    class="action-btn copy-btn"
+                    id="copyBtn">
+
+                    📋 Copy Result
+
+                </button>
+
+
+                <button
+                    class="action-btn clear-btn"
+                    id="clearBtn">
+
+                    Clear
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFO -->
+
+        <div class="info-grid">
+
+            <div class="info-card">
+
+                <span class="emoji">
+                    ⚡
+                </span>
+
+                <h3>
+                    Instant Results
+                </h3>
+
+                <p>
+                    Results update automatically
+                    as you type.
+                </p>
+
+            </div>
+
+
+            <div class="info-card">
+
+                <span class="emoji">
+                    🔒
+                </span>
+
+                <h3>
+                    Private
+                </h3>
+
+                <p>
+                    Your calculations happen
+                    directly in your browser.
+                </p>
+
+            </div>
+
+
+            <div class="info-card">
+
+                <span class="emoji">
+                    📱
+                </span>
+
+                <h3>
+                    Works Everywhere
+                </h3>
+
+                <p>
+                    Designed for phones,
+                    tablets and computers.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <span>
+            © 2026 QuickConvert
+        </span>
+
+        <span>
+            Simple tools. No signup.
+        </span>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
